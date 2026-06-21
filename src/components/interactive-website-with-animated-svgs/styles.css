@@ -1,0 +1,176 @@
+*{
+   padding: 0;
+   margin: 0;
+   box-sizing: border-box;
+}
+
+@font-face {
+   font-family: t;
+   src: url(/fonts/helvetica-now-text-light.ttf);
+}
+
+@font-face {
+   font-family: m;
+   src: url(/fonts/helvetica-now-text-medium.ttf);
+}
+
+body{
+   height: 100vh;
+   overflow-x: hidden;
+   font-family: m;
+   /* background-color: #331919;
+   color: #e25f4c; */
+}
+
+.padding{
+   padding: 3rem;
+}
+
+/* Header */
+.navbar{
+   position: fixed;
+   top: 0;
+   width: 100%;
+   padding: 1rem 4rem;
+   padding-top: 3rem;
+}
+
+.menu{
+   display: flex;
+   align-items: center;
+   justify-content: space-between;
+   list-style: none;
+   font-weight: bolder;
+}
+
+.menu span{
+   font-size: t;
+}
+
+/* Hero */
+.container{
+   max-width: 900px;
+   width: 100%;
+   height: 100%;
+   
+   margin: auto;
+   margin-top: 4rem;
+   padding: 2rem;
+   position: relative;
+}
+
+.img{
+   background: url('/public/cover.jpeg');
+   background-position: center;
+   background-repeat: no-repeat;
+   background-size: cover;
+   width: 100%;
+   padding-bottom: 90%;
+}
+
+.img-bg1{
+   clip-path: circle(39% at 50% 50%);
+   position: absolute;
+   top: 0;
+   left: 0;
+}
+
+svg{
+   position: absolute;
+   top: 0;
+}
+
+.content{
+   position: absolute;
+   top: 0;
+   left: 0;
+   color: #fff;
+   display: flex;
+   align-items: center;
+   justify-content: space-between;
+   width: 100%;
+   height: 100%;
+   padding: 0 4rem;
+}
+
+.hole{
+   width: 20px;
+   height: 20px;
+   background-color: black;
+   border-radius: 50%;
+}
+
+.title{
+   margin-left: 7rem; 
+}
+
+.social-media{
+   margin-left: 7rem; 
+}
+
+/* Text content */
+.text-content{
+   display: flex;
+   flex-direction: column;
+   font-size: 75px;
+   text-transform: uppercase;
+   border-top: 2px solid #e25f4c;
+   padding-right: 1rem;
+}
+
+.txt-content{
+   height: auto;
+   overflow: hidden;
+}
+
+.text-2{
+   align-self: end;
+}
+
+.category{
+   display: flex;
+   padding: 4rem;
+   font-size: 13px;
+}
+
+.category h3:first-child{
+   flex: .85
+}
+
+.category h3:nth-child(2){
+   flex: 1;
+}
+
+.lists{
+   max-width: 1600px;
+   width: 100%;
+}
+
+.list{
+   display: flex;
+   width: 100%;
+}
+
+.list div{
+   width: 33.33%;
+} 
+
+.img-container img{
+   height: 200px;
+   width: 200px;
+   object-fit: cover;
+   position: absolute;
+   right: 100px;
+}
+
+.list .txt{
+   font-size: 30px;
+   text-transform: capitalize;
+   line-height: 1.33;
+   color: #864141;
+}
+
+.list:hover .txt{
+   /* color: #331919; */
+   cursor: pointer;
+}

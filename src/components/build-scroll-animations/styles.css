@@ -7,3 +7,8 @@ body{
     color: #73403c;
     overflow-x: hidden; 
 }
+
+.section-1{
+    background-color: #fadadd;
+    background-image: linear-gradient(147deg, #fadadd 0%, #fc9ead 74%);
+}

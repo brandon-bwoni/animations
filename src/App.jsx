@@ -1,11 +1,9 @@
-import Navbar from "./components/animated-sidebar/Navbar";
-import BuildScrollAnimations from "./components/build-scroll-animations/BuildScrollAnimations";
-import ScrollAnimationCard from "./components/scroll-animation-card/ScrollAnimationCard";
+import LandingPage from "./components/photography-portfolio/LandingPage";
 
 const App = () => {
   return (
     <>
-      <BuildScrollAnimations />
+      <LandingPage />
     </>
   );
 };
