@@ -21,39 +21,38 @@ const ZoomEffect = () => {
 
   useLayoutEffect(() => {
     let ctx = gsap.context(() => {
+      // 1. Pin the background
       ScrollTrigger.create({
         trigger: bg1.current,
         pin: bg1.current,
-
+        pinSpacing: false,
         start: "top top",
         endTrigger: ".last",
         end: "bottom bottom",
       });
+
+      // 2. Timeline with a defined end so scrub works
+      gsap
+        .timeline({
+          scrollTrigger: {
+            trigger: img_container.current,
+            pin: img_container.current,
+            scrub: 1,
+            start: "top top",
+            end: "+=150%", // ← was missing
+          },
+        })
+        .to(img.current, { transform: "translateZ(2200px)" }, 0)
+        .to(text1.current, { y: -800 }, "<0.05")
+        .to(text2.current, { y: -800 }, "<0.08")
+        .fromTo(
+          container.current,
+          { yPercent: 100, scaleY: 2 },
+          { yPercent: 0, scaleY: 1 },
+        );
+
+      ScrollTrigger.refresh();
     });
-
-    gsap.set(container.current, {
-      marginTop: -container.current.offsetHeight,
-    });
-
-    ScrollTrigger.refresh();
-
-    gsap
-      .timeline({
-        scrollTrigger: {
-          trigger: img_container.current,
-          pin: img_container.current,
-          scrub: 1,
-          start: "0% 0%",
-        },
-      })
-      .to(img.current, { transform: "translateZ(2200px)" }, 0)
-      .to(text1.current, { y: -800 }, 0.05, "<")
-      .to(text2.current, { y: -800 }, 0.08, "<")
-      .fromTo(
-        container.current,
-        { yPercent: 100, scaleY: 2 },
-        { yPercent: 0, scaleY: 1 },
-      );
 
     return () => ctx.revert();
   }, []);
