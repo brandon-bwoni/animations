@@ -1,9 +1,9 @@
-import LandingPage from "./components/photography-portfolio/LandingPage";
+import ZoomEffect from "./components/zoom-effect/ZoomEffect";
 
 const App = () => {
   return (
     <>
-      <LandingPage />
+      <ZoomEffect />
     </>
   );
 };
